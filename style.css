@@ -1,0 +1,152 @@
+/* Using TailwindCSS via a CDN for rapid prototyping, but custom styles are below */
+@import "https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css";
+
+:root {
+    --background-dark: #111827;
+    --background-light: #1F2937;
+    --border-color: #374151;
+    --text-primary: #F9FAFB;
+    --text-secondary: #9CA3AF;
+    --accent-color: #38BDF8;
+    --accent-hover: #7DD3FC;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-dark);
+    color: var(--text-primary);
+}
+
+/* --- Sidebar --- */
+.sidebar-link {
+    transition: all 0.2s ease-in-out;
+    border-left: 3px solid transparent;
+}
+
+.sidebar-link:hover {
+    background-color: var(--background-light);
+    color: var(--accent-hover);
+    border-left-color: var(--accent-hover);
+}
+
+.sidebar-link.active {
+    background-color: var(--background-light);
+    color: var(--accent-color);
+    border-left-color: var(--accent-color);
+    font-weight: 600;
+}
+
+/* --- Planner Board --- */
+.planner-column {
+    background-color: var(--background-light);
+    min-height: 400px;
+}
+
+.planner-card {
+    cursor: grab;
+    transition: background-color 0.2s, box-shadow 0.2s;
+    background-color: #374151;
+}
+
+.planner-card:hover {
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.3);
+}
+
+.planner-card.dragging {
+    opacity: 0.5;
+    transform: rotate(3deg);
+}
+
+.drag-over {
+    background-color: rgba(56, 189, 248, 0.1);
+    border: 2px dashed var(--accent-color);
+}
+
+/* --- Hierarchical Tree Views (Components & Folders) --- */
+.tree ul {
+    padding-left: 1.5rem;
+    position: relative;
+}
+.tree li {
+    position: relative;
+    padding-left: 1rem;
+    list-style: none;
+}
+.tree li::before, .tree li::after {
+    content: '';
+    position: absolute;
+    left: 0;
+}
+.tree li::before {
+    border-left: 1px solid var(--border-color);
+    height: 100%;
+    top: 0;
+    width: 1px;
+}
+.tree li:last-child::before {
+    height: 1.25rem;
+}
+.tree li::after {
+    border-top: 1px solid var(--border-color);
+    height: 20px;
+    top: 1.25rem;
+    width: 1rem;
+}
+
+/* --- Architecture Diagrams --- */
+.arch-diagram .layer-bg {
+    fill: var(--background-light);
+    stroke: var(--border-color);
+    stroke-width: 1.5;
+}
+.arch-diagram .layer-title {
+    font-size: 14px;
+    font-weight: 600;
+    fill: var(--text-primary);
+    text-anchor: middle;
+}
+.arch-diagram .layer-desc {
+    font-size: 12px;
+    fill: var(--text-secondary);
+    text-anchor: middle;
+}
+.arch-diagram .component-box {
+    fill: var(--background-dark);
+    stroke: var(--accent-color);
+    stroke-width: 1;
+}
+.arch-diagram .arrow {
+    stroke: var(--accent-color);
+    stroke-width: 1.5;
+    fill: none;
+}
+.arch-diagram #arrowhead polygon {
+    fill: var(--accent-color);
+}
+.arch-diagram .channel-text {
+    font-size: 12px;
+    font-weight: 600;
+    fill: var(--accent-hover);
+    text-anchor: middle;
+}
+.arch-diagram .channel-text-desc {
+    font-size: 10px;
+    fill: var(--text-secondary);
+    text-anchor: middle;
+}
+
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--background-light);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #4B5563;
+}

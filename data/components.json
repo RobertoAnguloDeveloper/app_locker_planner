@@ -1,0 +1,44 @@
+{
+    "name": "App Locker System (Flutter)",
+    "children": [
+        { "name": "Presentation Layer (Widgets)", "children": [
+            { "name": "Screens / Pages", "children": [
+                {"name": "HomeScreen (App List)"},
+                {"name": "LockScreen"},
+                {"name": "SettingsScreen"}
+            ]},
+            { "name": "Common Widgets", "children": [
+                {"name": "AppListItem.dart"},
+                {"name": "PinEntryPad.dart"}
+            ]}
+        ]},
+        { "name": "Application / State Management Layer", "children": [
+            { "name": "BLoC / Provider / Riverpod", "children": [
+                { "name": "AppLockBloc (Manages locked apps state)"},
+                { "name": "AuthBloc (Manages PIN authentication)"}
+            ]},
+            { "name": "Services", "children": [
+                 { "name": "AppMonitorService (Uses method channels to detect app launches)"}
+            ]}
+        ]},
+        { "name": "Domain Layer", "children": [
+            { "name": "Models", "children": [
+                {"name": "AppInfo.dart"}
+            ]},
+            { "name": "Repositories (Abstract)", "children":[
+                {"name": "i_settings_repository.dart"}
+            ]}
+        ]},
+        { "name": "Infrastructure Layer", "children": [
+            { "name": "Platform Channels (MethodChannel)", "children": [
+                {"name": "Communicates with native Android code for Device Admin & app monitoring"}
+            ]},
+            { "name": "Data Sources", "children":[
+                 { "name": "Shared Preferences (for settings)"},
+                 { "name": "Secure Storage (for PIN)"},
+                 { "name": "File System (for logs)"}
+            ]}
+        ]}
+    ]
+}
+

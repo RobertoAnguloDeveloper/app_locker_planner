@@ -1,0 +1,31 @@
+{
+    "name": "app_locker_flutter", "icon": "folder",
+    "children": [
+        { "name": "lib", "icon": "folder", "children": [
+            { "name": "main.dart", "icon": "file" },
+            { "name": "src", "icon": "folder", "children": [
+                { "name": "presentation", "icon": "folder", "children": [
+                    { "name": "screens", "icon": "folder" },
+                    { "name": "widgets", "icon": "folder" }
+                ]},
+                { "name": "application", "icon": "folder", "children": [
+                    { "name": "blocs", "icon": "folder" },
+                    { "name": "services", "icon": "folder" }
+                ]},
+                { "name": "domain", "icon": "folder", "children": [
+                    { "name": "models", "icon": "folder" },
+                    { "name": "repositories", "icon": "folder" }
+                ]},
+                { "name": "infrastructure", "icon": "folder", "children": [
+                    { "name": "datasources", "icon": "folder" },
+                    { "name": "repositories_impl", "icon": "folder" }
+                ]}
+            ]}
+        ]},
+        { "name": "assets", "icon": "folder" },
+        { "name": "test", "icon": "folder" },
+        { "name": "pubspec.yaml", "icon": "file" },
+        { "name": "README.md", "icon": "file" }
+    ]
+}
+

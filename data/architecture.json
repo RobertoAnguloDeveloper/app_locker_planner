@@ -1,0 +1,14 @@
+{
+    "title": "Software Architecture Overview",
+    "description": "A deep dive into the technical design and structure of the App Locker application.",
+    "sections": [
+        {
+            "title": "Layered Architecture (Clean Architecture)",
+            "content": "The application follows the principles of Clean Architecture to create a separation of concerns. This makes the codebase modular, scalable, easier to test, and independent of UI, databases, and frameworks. The dependencies flow inwards: UI depends on Application logic, which depends on the core Domain models. The Infrastructure layer implements details defined by the outer layers."
+        },
+        {
+            "title": "Native Platform Communication",
+            "content": "Since Flutter is a cross-platform UI toolkit, it cannot directly access certain native Android features like the Device Administrator API or query other running apps. To achieve this, we use Flutter's <code>MethodChannel</code>. This acts as a bridge, allowing the Dart code in Flutter to invoke methods written in native Kotlin (or Java) on the Android side, and for the native code to send results back."
+        }
+    ]
+}

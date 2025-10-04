@@ -1,0 +1,36 @@
+[
+    {
+        "title": "Initial Setup and Configuration",
+        "description": "A new administrator installs the app and configures it for the first time.",
+        "userStories": [
+            "As an admin, I want to set a master PIN on the first launch so that all settings and locked apps are immediately secured.",
+            "As an admin, I want to be prompted to grant Device Admin permission with a clear explanation so that the app can be protected from uninstallation."
+        ]
+    },
+    {
+        "title": "Manage Application Locks",
+        "description": "The administrator manages which applications on the device are locked and configures settings.",
+        "userStories": [
+            "As an admin, I want to see a list of all installed applications on my device so I can easily find the ones I want to lock.",
+            "As an admin, I want to tap an app in the list to toggle its lock state (on/off) so I can quickly manage my security settings.",
+            "As an admin, I want to change the master PIN from a settings screen so I can update my credentials periodically."
+        ]
+    },
+    {
+        "title": "Access a Locked Application",
+        "description": "A general user tries to open an application that has been locked by the administrator.",
+        "userStories": [
+            "As a user, I want to be shown a PIN screen when I try to open a locked app so I have an opportunity to unlock it.",
+            "As a user, I want to gain access to the app after entering the correct PIN.",
+            "As a user, I want to be shown an error and denied access if I enter an incorrect PIN."
+        ]
+    },
+    {
+        "title": "Deactivate Protection and Audit",
+        "description": "The administrator decides to remove the App Locker's protections and review security logs.",
+        "userStories": [
+            "As an admin, I want to securely deactivate the Device Admin status from within the app so that I can legitimately uninstall it when needed.",
+            "As an admin, I expect a log to be created when I disable the Device Admin protection so that there is a record of this action."
+        ]
+    }
+]

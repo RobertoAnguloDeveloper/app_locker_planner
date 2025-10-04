@@ -1,0 +1,17 @@
+{
+    "todo": [
+        
+        
+    ],
+    "inProgress": [
+        
+    ],
+    "done": [
+        { "id": "PBI-01", "title": "Set master PIN", "assignee": "Roberto" },
+        { "id": "PBI-02", "title": "Grant Device Admin", "assignee": "Roberto" },
+        { "id": "PBI-03", "title": "Intercept app launch", "assignee": "Roberto" },
+        { "id": "PBI-04", "title": "Show PIN screen", "assignee": "Roberto" },
+        { "id": "PBI-05", "title": "List all application", "assignee": "Roberto" },
+        { "id": "PBI-06", "title": "List all installed apps", "assignee": "Roberto" }
+    ]
+}

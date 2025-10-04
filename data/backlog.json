@@ -1,0 +1,22 @@
+[
+    { "id": "PBI-01", "userStory": "As an admin, I want to set a master PIN on the first launch.", "priority": "Highest", "estimate": 3, "epic": "Core Security Setup" },
+    { "id": "PBI-02", "userStory": "As an admin, I want to be prompted to grant Device Admin permission with a clear explanation.", "priority": "Highest", "estimate": 5, "epic": "Core Security Setup" },
+    { "id": "PBI-03", "userStory": "As an admin, I want to securely deactivate the Device Admin status from within the app.", "priority": "Medium", "estimate": 3, "epic": "Core Security Setup" },
+    { "id": "PBI-04", "userStory": "(Task) Securely store the PIN using strong hashing.", "priority": "High", "estimate": 5, "epic": "Core Security Setup" },
+    { "id": "PBI-05", "userStory": "As an admin, I want to see a list of all installed applications on my device.", "priority": "High", "estimate": 3, "epic": "App Locking" },
+    { "id": "PBI-06", "userStory": "As an admin, I want to tap an app in the list to toggle its lock state (on/off).", "priority": "High", "estimate": 2, "epic": "App Locking" },
+    { "id": "PBI-07", "userStory": "As a user, I want to be shown a PIN screen when I try to open a locked app.", "priority": "Highest", "estimate": 3, "epic": "App Locking" },
+    { "id": "PBI-08", "userStory": "As a user, I want to gain access to the app after entering the correct PIN.", "priority": "Highest", "estimate": 2, "epic": "App Locking" },
+    { "id": "PBI-09", "userStory": "As a user, I want to be shown an error and denied access if I enter an incorrect PIN.", "priority": "Highest", "estimate": 2, "epic": "App Locking" },
+    { "id": "PBI-10", "userStory": "(Task) Intercept the launch of other applications to check their lock status.", "priority": "Highest", "estimate": 8, "epic": "App Locking" },
+    { "id": "PBI-11", "userStory": "(Task) Validate the entered PIN and either grant or deny access to the requested application.", "priority": "Highest", "estimate": 3, "epic": "App Locking" },
+    { "id": "PBI-12", "userStory": "As an admin, I want to change the master PIN from a settings screen.", "priority": "Medium", "estimate": 2, "epic": "Feature Enhancement" },
+    { "id": "PBI-13", "userStory": "As an admin, I want a secure PIN recovery option (e.g., a security question).", "priority": "Low", "estimate": 5, "epic": "Feature Enhancement" },
+    { "id": "PBI-14", "userStory": "(Task) Implement a temporary lockout mechanism after 5 consecutive incorrect PIN attempts.", "priority": "Medium", "estimate": 3, "epic": "Feature Enhancement" },
+    { "id": "PBI-15", "userStory": "As an admin, I expect a log to be created when I disable the Device Admin protection.", "priority": "Low", "estimate": 3, "epic": "Auditing" },
+    { "id": "PBI-16", "userStory": "(Task) Log the date and time with the tag 'Uninstalled at' to the 'al_logs' folder when Device Admin status is deactivated.", "priority": "Low", "estimate": 2, "epic": "Auditing" },
+    { "id": "PBI-17", "userStory": "(Task) Log the date and time with the tag 'Force Stopped at' to the 'al_logs' folder on the next app restart after it has been force-stopped.", "priority": "Low", "estimate": 5, "epic": "Auditing" },
+    { "id": "PBI-18", "userStory": "(Task) Create a clean, intuitive, and user-friendly UI based on modern Material Design principles.", "priority": "Medium", "estimate": 5, "epic": "UI/UX & Reliability" },
+    { "id": "PBI-19", "userStory": "(Task) Create a simple and clear onboarding flow for the initial setup.", "priority": "Medium", "estimate": 3, "epic": "UI/UX & Reliability" },
+    { "id": "PBI-20", "userStory": "(Task) Ensure the app's background monitoring service starts automatically when the device boots up.", "priority": "High", "estimate": 3, "epic": "UI/UX & Reliability" }
+]

@@ -1,0 +1,15 @@
+{
+    "title": "Business Model Canvas: App Locker",
+    "description": "A strategic overview of the key components that drive the App Locker business.",
+    "canvases": [
+        { "title": "Value Propositions", "content": "Enhanced digital security and privacy for personal/business data on Android devices. Peace of mind through robust, admin-controlled app locking. Simple, user-friendly interface." },
+        { "title": "Customer Segments", "content": "Parents wanting to control children's app usage, Businesses securing corporate data on employee devices, Privacy-conscious individuals." },
+        { "title": "Customer Relationships", "content": "Automated (in-app guidance), Self-service model, Potential for community support forums." },
+        { "title": "Channels", "content": "Google Play Store, Direct APK download from official website, Partnerships with device management solution providers." },
+        { "title": "Key Activities", "content": "Software development & maintenance, Security updates, User support, Marketing & promotion." },
+        { "title": "Key Resources", "content": "Skilled Android developers, Secure server infrastructure for potential premium features, Brand reputation." },
+        { "title": "Key Partners", "content": "Google (Play Store), MDM (Mobile Device Management) providers, Cybersecurity blogs for promotion." },
+        { "title": "Cost Structure", "content": "Developer salaries, Server hosting costs, Google Play developer fees, Marketing expenses." },
+        { "title": "Revenue Streams", "content": "Freemium model (core features free), Premium version (advanced features like remote wipe, custom branding), B2B licensing for corporate use." }
+    ]
+}
